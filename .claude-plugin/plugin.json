@@ -1,0 +1,19 @@
+{
+  "name": "agentlair-email",
+  "description": "AgentLair email channel for Claude Code — route inbound emails into your session and reply with send_email. Sender gating, configurable polling, and two-way communication via @agentlair.dev addresses.",
+  "version": "0.1.0",
+  "keywords": [
+    "email",
+    "channel",
+    "messaging",
+    "mcp",
+    "agentlair"
+  ],
+  "author": {
+    "name": "Synlig Digital",
+    "email": "hei@synligdigital.no"
+  },
+  "homepage": "https://agentlair.dev",
+  "repository": "https://github.com/piiiico/agentlair-email",
+  "license": "MIT"
+}
